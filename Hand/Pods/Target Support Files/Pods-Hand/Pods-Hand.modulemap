@@ -1,0 +1,6 @@
+framework module Pods_Hand {
+  umbrella header "Pods-Hand-umbrella.h"
+
+  export *
+  module * { export * }
+}
